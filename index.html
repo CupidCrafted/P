@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Retro Correspondence</title>
+    <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Courier+Prime&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --paper: #f4ecd8;
+            --ink: #2c2c2c;
+            --accent: #8b0000;
+        }
+
+        body, html {
+            margin: 0;
+            padding: 0;
+            background-color: #1a1a1a;
+            color: var(--ink);
+            font-family: 'Special Elite', serif;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        .grain {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: url('https://www.transparenttextures.com/patterns/stardust.png');
+            opacity: 0.05;
+            pointer-events: none;
+            z-index: 9999;
+        }
+
+        .page {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: var(--paper);
+            box-shadow: inset 0 0 100px rgba(0,0,0,0.1);
+            position: relative;
+            padding: 60px 20px;
+            border-bottom: 2px solid #ddd;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 100%;
+            text-align: center;
+        }
+
+        .photo-frame {
+            background: white;
+            padding: 15px 15px 45px 15px;
+            box-shadow: 5px 5px 15px rgba(0,0,0,0.3);
+            transform: rotate(-2deg);
+            display: inline-block;
+            margin: 20px;
+            transition: transform 0.3s ease;
+        }
+
+        .photo-frame img {
+            width: 300px;
+            height: 400px;
+            object-fit: cover;
+            filter: sepia(0.3) contrast(1.1);
+        }
+
+        .photo-caption {
+            font-family: 'Courier Prime', monospace;
+            font-size: 0.9rem;
+            margin-top: 10px;
+            color: #555;
+        }
+
+        h1 { font-size: 3rem; margin-bottom: 20px; }
+        h2 { font-size: 2.2rem; }
+        p { font-size: 1.2rem; line-height: 1.6; max-width: 600px; margin: 0 auto; }
+
+        .letter {
+            background: #fff;
+            padding: 60px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            text-align: left;
+            transform: rotate(1deg);
+            border-radius: 2px;
+            max-width: 650px;
+            margin: 0 auto;
+        }
+
+        .signature {
+            font-family: 'Courier Prime', monospace;
+            margin-top: 40px;
+            color: var(--accent);
+            font-weight: bold;
+        }
+
+        .watermark {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            font-size: 0.8rem;
+            opacity: 0.6;
+            color: var(--ink);
+            z-index: 1000;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="grain"></div>
+
+    <section class="page">
+        <div class="container">
+            <div class="photo-frame" style="transform: rotate(3deg);">
+                <img src="https://i.postimg.cc/pXndtKsC/temp-image-23F8F5BF-D3E7-4F1B-8363-AE1D1A0195D0.webp" alt="Solo 1">
+                <div class="photo-caption">Chapter 1: The Beginning</div>
+            </div>
+            <h1>The Archives of Us.</h1>
+            <p>A collection of moments, captured in the static of time.</p>
+            <p style="margin-top: 50px; font-size: 0.9rem;">(Scroll to open the file)</p>
+        </div>
+    </section>
+
+    <section class="page">
+        <div class="container">
+            <div class="photo-frame" style="transform: rotate(-4deg);">
+                <img src="https://i.postimg.cc/HWNLK69x/temp-image-C516E3B5-849A-4001-A79C-FD43616066C6.webp" alt="Solo 2">
+                <div class="photo-caption">Chapter 2: The Other Side</div>
+            </div>
+            <h2>Then, the worlds collided.</h2>
+            <p>It wasn't a movie, but it was the start of the best story I've ever read.</p>
+        </div>
+    </section>
+
+    <section class="page">
+        <div class="container">
+            <h2>The Super 8 Montage</h2>
+            <div style="display: flex; flex-wrap: wrap; justify-content: center;">
+                <div class="photo-frame">
+                    <img src="https://i.postimg.cc/BbRQKvnr/temp-image-33495CD1-F9D1-4F61-A046-F96020E24C5C.webp">
+                </div>
+                <div class="photo-frame" style="transform: rotate(2deg);">
+                    <img src="https://i.postimg.cc/7PRLcKn7/temp-image-61FE4741-27DA-49D3-9B7F-2E458BC78C26.webp" alt="Together 2">
+                </div>
+            </div>
+            <p>Every laugh, every blur, every quiet second in between.</p>
+        </div>
+    </section>
+
+    <section class="page" id="final">
+        <div class="container">
+            <div class="letter">
+                <p><strong>Date: February 14, 2026</strong></p>
+                <p><strong>To: Mclean</strong></p>
+                <br>
+                <p>My dearest Mclean,</p>
+                <br>
+                <p>Four months have flown by, and every moment with you has been a cherished memory. Your presence in my life has brought so much joy and warmth, and I find myself falling more deeply for you with each passing day.</p>
+                <br>
+                <p>Thank you for always being there for me through every high and low. Your unwavering support and love mean the world to me. I'm incredibly grateful for your patience, your understanding, and the way you make me feel like the most special person in the world.</p>
+                <br>
+                <p>I can't wait to see what the future holds for us. I love you more than words can express.</p>
+                
+                <p class="signature">Happy Valentine’s Day, Mclean</p>
+
+                <div class="photo-frame" style="transform: rotate(0deg); display: block; margin: 40px auto 0 auto; text-align: center;">
+                    <img src="https://i.postimg.cc/qqNvqK4q/temp-image-DD8C0D6E-4285-4E0A-9131-803437513F0D.webp" alt="Our Best Memory" style="width: 250px; height: auto;">
+                    <div class="photo-caption">Locked in. 2026.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <a href="#" class="watermark">powered by 🏹cupidcrafted</a>
+
+</body>
+</html>
